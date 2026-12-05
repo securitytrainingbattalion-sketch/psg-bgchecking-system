@@ -4164,7 +4164,7 @@ Reference Number: ${escapeHtml(refNumber)}</div>
     // =========================================================================
     let academyPreviewRows = [];
     let academyPermissions = ["SUPER_ADMINISTRATOR"];
-    const academyId = () => `TPNP-ACAD-${new Date().getFullYear()}-${Math.random().toString(36).slice(2,8).toUpperCase()}`;
+    const academyId = () => `PSG-ACAD-${new Date().getFullYear()}-${Math.random().toString(36).slice(2,8).toUpperCase()}`;
     async function getAcademyPermissions() {
       const snap = await getDoc(doc(db, "system_settings", "academy_verification_permissions"));
       academyPermissions = snap.exists() && Array.isArray(snap.data().roles) ? snap.data().roles : ["SUPER_ADMINISTRATOR"];
